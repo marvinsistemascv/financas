@@ -1,0 +1,136 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:background="@drawable/background_item_borda_redonda_roxo"
+    android:elevation="4dp"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/txtDescricaoCartao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="#000000"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Parcelas e botão pagar -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:weightSum="3">
+
+        <TextView
+            android:id="@+id/txt_qtd_parcelas"
+            android:layout_width="185dp"
+            android:layout_height="match_parent"
+            android:text="Parcelas: 5/10"
+            android:textColor="#888888"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/txt_valor_parcela"
+            android:layout_width="184dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="R$ 250,00"
+            android:textColor="#014897"
+            android:textSize="13sp" />
+
+
+    </LinearLayout>
+
+    <!-- Pago / Restante -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <TextView
+            android:id="@+id/txt_qtd_pago"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Pago: R$ 1250,00"
+            android:textColor="@color/teal_700"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/txt_qtd_restante"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:text="Restante: R$ 1250,00"
+            android:textColor="#F84D04"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Total -->
+    <TextView
+        android:id="@+id/txt_total_conta_cartao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:text="Total: R$ 2500,00"
+        android:textColor="#F84D04"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="6dp"
+        android:background="#CCCCCC" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:gravity="center_vertical">
+
+        <!-- Botão excluir à esquerda -->
+        <ImageButton
+            android:id="@+id/btnExcluirCartao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_gravity="start"
+            android:background="@drawable/botao_borda_redonda"
+            android:contentDescription="Excluir cartão"
+            android:padding="6dp"
+            android:scaleType="centerInside"
+            app:srcCompat="@drawable/ic_remover" />
+
+        <!-- Botão pagar à direita -->
+        <ImageButton
+            android:id="@+id/btnPagarParcela"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_gravity="end"
+            android:background="@drawable/botao_borda_redonda"
+            android:contentDescription="Pagar parcela"
+            android:padding="6dp"
+            android:scaleType="centerInside"
+            app:srcCompat="@drawable/ic_baixar" />
+    </LinearLayout>
+
+
+
+</LinearLayout>

@@ -1,0 +1,99 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:orientation="vertical"
+    android:background="@drawable/background_item_borda_redonda_roxo"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/dialogTituloCartao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Compra no Cartão"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="end">
+
+        <EditText
+            android:id="@+id/txt_conta_cartao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descrição" />
+
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="end">
+
+        <EditText
+            android:id="@+id/txt_qtd_parcela_cartao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="Qtd Parcelas"
+            android:inputType="number" />
+
+
+        <EditText
+            android:id="@+id/txt_pagas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="Qtd Pago"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/txt_valor_parcela_cartao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Valor Parcela"
+            android:inputType="numberDecimal" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btnCancelarCartao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Cancelar"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#9E9E9E"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/botao_bonito" />
+
+        <Button
+            android:id="@+id/btnAdicionarCartao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Adicionar"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#4CAF50"
+            android:background="@drawable/botao_bonito" />
+
+
+    </LinearLayout>
+</LinearLayout>

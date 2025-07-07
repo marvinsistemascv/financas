@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/drawable/background_item.xml" value="0.2359375" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/drawable/background_item_borda_redonda.xml" value="0.24427083333333333" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/drawable/background_item_borda_redonda_azul.xml" value="0.24427083333333333" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/drawable/background_item_borda_redonda_laranja.xml" value="0.28177083333333336" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/drawable/background_item_borda_redonda_roxo.xml" value="0.28177083333333336" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/drawable/botao_bonito.xml" value="0.15885416666666666" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/drawable/botao_borda_redonda.xml" value="0.26666666666666666" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/drawable/ic_add.xml" value="0.1361111111111111" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/activity_main.xml" value="0.22" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/dialog_nova_despesa.xml" value="0.5" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/dialog_nova_receita.xml" value="0.3" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/dialog_novo_cartao.xml" value="0.33" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/fragment_cartao.xml" value="0.1421875" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/fragment_dashboard.xml" value="0.3" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/fragment_despesas.xml" value="0.25" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/fragment_home.xml" value="0.14895833333333333" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/fragment_notifications.xml" value="0.14895833333333333" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/fragment_rateio.xml" value="0.3" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/fragment_receitas.xml" value="0.3" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/fragment_resultado.xml" value="0.21927083333333333" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/item_cartao.xml" value="0.26899383983572894" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/item_despesa.xml" value="0.5" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/item_rateio.xml" value="0.5" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/layout/item_receita.xml" value="0.3" />
+        <entry key="..\:/Projetos Android/MarvinFinanas/app/src/main/res/menu/bottom_nav_menu.xml" value="0.3" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

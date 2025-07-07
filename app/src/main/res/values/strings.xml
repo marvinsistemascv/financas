@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Marvin Finanças</string>
+    <string name="title_home">Despesas</string>
+    <string name="title_dashboard">Receitas</string>
+    <string name="title_notifications">Cartão</string>
+    <string name="title_resultado">Resultado</string>
+</resources>
